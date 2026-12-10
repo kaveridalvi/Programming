@@ -7,7 +7,7 @@ public class Pattern1
         {
             for(int j=1;j<=n;j++)
             {
-                if(i==j)
+                if(j==1 || i==n)
                 {
                     System.out.print("* ");
                 }
