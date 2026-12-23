@@ -7,11 +7,8 @@ public class CountOfSubArray
         {
             for(int j=i;j<a.length;j++)
             {    
-                for(int k=j;k<=j;k++)
-                {
-                  count++;  
-                }
-                System.out.println(); 
+                
+               count++;
             }
         }
         System.out.println("The count of sub array is :" +count);
