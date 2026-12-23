@@ -7,11 +7,10 @@ public class CountOfSubArray
         {
             for(int j=i;j<a.length;j++)
             {    
-                for(int k=i;k<=j;k++)
+                for(int k=j;k<=j;k++)
                 {
-                    
+                  count++;  
                 }
-                count++;
                 System.out.println(); 
             }
         }
